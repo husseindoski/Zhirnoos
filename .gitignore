@@ -1,0 +1,16 @@
+# build output (never upload these — put the built zip in a GitHub Release instead)
+build/
+dist/
+zbuild_env/
+*.spec
+build_log.txt
+__pycache__/
+*.pyc
+
+# big binaries
+ffmpeg.exe
+*.zip
+
+# local files
+.DS_Store
+Thumbs.db

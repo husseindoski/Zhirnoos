@@ -1,0 +1,14 @@
+# Required
+faster-whisper
+numpy
+PyQt6
+
+# Optional: fallback translator
+deep-translator
+
+# Optional: Kurdish Sorani speech (large download)
+# transformers
+# torch
+
+# Only for building Zhirnoos.exe
+pyinstaller
