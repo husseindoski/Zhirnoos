@@ -9,7 +9,6 @@
 #   • Sync fix: subtitles start on the first spoken word (word timestamps +
 #     voice detection + energy snap) instead of appearing before speech.
 #   • Fake-credit fix: removes Whisper "ghost" lines such as
-#     "Subtitles by…", "Translated by…", "ترجمة نانسي قنقر", "Thanks for watching".
 #   • Full subtitle style: font, size, bold/italic, colours, outline, shadow,
 #     background box, position, margins, lines, chars per line, live preview.
 #   • 92 languages. Outputs SRT / ASS (styled) / VTT / TXT / JSON.
