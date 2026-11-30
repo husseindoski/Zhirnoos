@@ -110,8 +110,9 @@ automatically when no `Zhirnoos` folder is next to it.
 ## ⚠️ Known limits
 
 - Windows only (macOS not supported yet)
-- Kurdish **speech** recognition is not in the standard build — translating **into** Kurdish works
-- Translate mode uses Google Translate and needs internet
+- Kurdish Sorani speech recognition needs the Full (F) build. The Light build can still translate INTO Kurdish.
+- The first run downloads the speech model once (internet needed one time). After that, Transcribe works offline.
+- Translate mode uses Google Translate, so it needs internet every time.
 
 ---
 
