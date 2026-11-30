@@ -5,7 +5,6 @@
 //   • Mode switch: TRANSCRIBE (same language) or TRANSLATE
 //   • Captions start on the first spoken word (engine sync fix)
 //     and follow the footage layer's position/trim/stretch in the comp
-//   • Fake credits removed ("Subtitles by…", "ترجمة نانسي قنقر", …)
 //   • 92 languages, Auto-detect, speech model choice
 //   • Rebuild Captions: restyle / re-animate without transcribing again
 //   • Cancel button, clear error messages, Kurdish/Arabic file names OK
